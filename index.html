@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Energy Monitor – Shifteh Solutions</title>
+<meta name="description" content="Home Energy Monitor is a private, self-hosted home energy monitoring system published by Shifteh Solutions.">
+<meta name="referrer" content="no-referrer">
+<!-- GOOGLE_SITE_VERIFICATION: insert the google-site-verification meta tag here only if Google asks for it -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f2a36"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#f5b833"/></svg><span>Home Energy Monitor</span></a>
+<nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></nav></div></header>
+<main id="main">
+<section class="hero">
+<p class="eyebrow">Shifteh Solutions</p>
+<h1>Home Energy Monitor</h1>
+<p class="lead">A private, self-hosted system that gives one household a clear overview of electricity, water and district heating – and keeps its own data safe.</p>
+</section>
+<div class="cards">
+<div class="card"><h3><span class="dot y"></span>Electricity</h3><p>Consumption, hourly spot prices and costs, calculated locally from official Danish data sources.</p></div>
+<div class="card"><h3><span class="dot b"></span>Water</h3><p>Usage and costs from the household’s own utility invoices.</p></div>
+<div class="card"><h3><span class="dot o"></span>District heating</h3><p>Heating usage and costs, combined with local weather data for context.</p></div>
+</div>
+<h2>How it works</h2>
+<p>Home Energy Monitor runs entirely on a computer in the household. All processing and storage happen locally. It is not a cloud service, it has no user accounts for the public, and it does not sell, share or analyse data for anyone else.</p>
+<h2>Google Drive backup</h2>
+<p>To protect against hardware failure, the system can store an off-site copy of its backups in the operator’s own Google Drive:</p>
+<ul class="clean">
+<li>Every backup is <strong>encrypted locally with AES-256 before upload</strong>. Google only receives encrypted files it cannot read.</li>
+<li>Access uses the limited <code>drive.file</code> scope: the app can only see files it created itself, never other documents in the Drive.</li>
+<li>Uploads only add files. The app never reads, changes or deletes anything else.</li>
+<li>The encryption key never leaves the household and is never uploaded.</li>
+</ul>
+<div class="note">Read the full <a href="privacy.html">Privacy Policy</a> for details about data handling, retention, deletion and how to revoke access, and the <a href="terms.html">Terms of Service</a>.</div>
+<h2>Contact</h2>
+<p>Home Energy Monitor is published by <strong>Shifteh Solutions</strong>. Questions can be raised through the organization’s GitHub page: <a href="https://github.com/Shifteh-Solutions">github.com/Shifteh-Solutions</a>.</p>
+
+</main>
+<footer><div class="bar"><span>&copy; 2026 Shifteh Solutions</span><span><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="https://github.com/Shifteh-Solutions">GitHub</a></span></div></footer>
+</body>
+</html>
